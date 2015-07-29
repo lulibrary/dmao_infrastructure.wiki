@@ -1,4 +1,4 @@
-## DMAOnline infrastructure
+# DMAOnline infrastructure
 
 The parent project is DMAOnline, funded by JISC. The project home page is at
 [http://dmao.info](http://dmao.info). The current demo dashboard can be
