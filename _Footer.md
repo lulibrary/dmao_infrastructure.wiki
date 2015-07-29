@@ -1,0 +1,1 @@
+![Logo](http://www.lancaster.ac.uk/media/wdp/style-assets/images/library/library.png)
